@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "specgum"
+version = "1.0.0"
+description = "Internal spectral consistency auditing, robust band consensus, and exact left-continuous split-group conformal risk control for cross-instrument spectroscopy."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "xgboost>=2.0",
+    "torch>=2.2",
+    "matplotlib>=3.8",
+    "pillow>=10.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["specgum*"]

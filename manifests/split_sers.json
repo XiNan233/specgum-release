@@ -1,0 +1,29 @@
+{
+  "source_csv": "ILSdata.csv",
+  "source_sha256": "dbd03d2973c42d44c60a9d12d0c878cf3ea17902443a8febc056706610baab7d",
+  "n_rows": 3336,
+  "n_wavenumbers": 534,
+  "dev_labs": [
+    "P01",
+    "P03",
+    "P04",
+    "P11",
+    "P13",
+    "P15",
+    "P16",
+    "P17",
+    "P18"
+  ],
+  "confirm_labs": [
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P14"
+  ],
+  "n_dev_rows": 2060,
+  "n_confirm_rows": 1276,
+  "n_dev_lab_methods": 22,
+  "n_confirm_lab_methods": 15
+}

@@ -1,0 +1,137 @@
+{
+  "source_zip": "GLORIA-2022.zip",
+  "source_zip_sha256": "f5ad5106d5fd74f0d874085a23e4189302e7409aed9f82d629ae6cdb47d21f14",
+  "n_retained": 7090,
+  "n_duplicates_removed": 47,
+  "wavelengths": [
+    400,
+    750,
+    351
+  ],
+  "dev_datasets": [
+    "AnsteeJ_AU_CSIRO",
+    "BindingC_CA_ECCC",
+    "BracherA_DE_AWI",
+    "DiVittorioC_US_WFU",
+    "GegeP_DE_DLR-IMF",
+    "GiardinoC_IT_CNR-IREA",
+    "GitelsonAA_US_UNL",
+    "GrebSR_US_WDNR",
+    "KravitzJ_ZA_UCT",
+    "LehmannMK_NZ_UOW_NZ_LK",
+    "MatsushitaB_JP_Tsukuba",
+    "MatthewsM_ZA_UCT",
+    "MishraDR_US_MSU",
+    "MooreT_US_UNH",
+    "NguyenTTH_VN_VNU-HUS",
+    "OlmansonLG_US_UMN",
+    "OndrusekM_US_NOAA-STAR_US_CST",
+    "SchallesJ_US_Creighton",
+    "SeaBASS_US_CCNY",
+    "SeaBASS_US_NOAA",
+    "SeaBASS_US_NRL",
+    "SeaBASS_US_NRL-USM",
+    "SimisSGH_NL_NIOO-KNAW",
+    "SiswantoE_JP_JAMSTEC",
+    "SpyrakosE_GB_STIR",
+    "VanderWoudeA_US_NOAA-GLERL",
+    "WernandMR_NL_NIOZ_CST",
+    "WernandMR_NL_NIOZ_LK",
+    "WertherM_GB_STIR",
+    "YueL_CN_CUG"
+  ],
+  "confirm_datasets": [
+    "AlikasK_EE_UT-TO",
+    "BarbosaCCF_BR_LabISA-INPE",
+    "DekkerAG_NL_VU",
+    "FernandezV_UY_MAUY",
+    "FicekD_PL_APSL",
+    "FichotCG_US_BU_PIE",
+    "HigaH_JP_YNU",
+    "JametC_FR_ULCO-LOG",
+    "KudelaR_US_UCSC",
+    "LehmannMK_NZ_UOW_NZ_CST",
+    "LiL_US_IUPUI",
+    "MaR_CN_NIGLAS",
+    "O'DonnellDM_US_UFI",
+    "OndrusekM_US_NOAA-STAR_KR_CST",
+    "OppeltN_DE_CAU_Kiel",
+    "Ruiz-VerduA_ES_UVEG-CEDEX",
+    "SalemSI_JP_KUAS",
+    "SeaBASS_DE_AWI",
+    "SeaBASS_US_ODU",
+    "SeaBASS_US_USF"
+  ],
+  "n_dev_datasets": 30,
+  "n_confirm_datasets": 20,
+  "targets": {
+    "Chla": {
+      "n_dev": 2758,
+      "n_confirm": 1979,
+      "n_dev_datasets": 28,
+      "n_confirm_datasets": 14,
+      "n_dev_datasets_ge10": 26,
+      "n_confirm_datasets_ge10": 12,
+      "n_dev_instruments": 19,
+      "n_confirm_instruments": 10,
+      "unseen_instruments_in_confirm": [
+        "FieldSpec",
+        "FieldSpec FR",
+        "FieldSpec Pro Dual VNIR",
+        "SE-590"
+      ]
+    },
+    "TSS": {
+      "n_dev": 2716,
+      "n_confirm": 1753,
+      "n_dev_datasets": 21,
+      "n_confirm_datasets": 15,
+      "n_dev_datasets_ge10": 20,
+      "n_confirm_datasets_ge10": 14,
+      "n_dev_instruments": 15,
+      "n_confirm_instruments": 11,
+      "unseen_instruments_in_confirm": [
+        "FieldSpec FR",
+        "FieldSpec Pro Dual VNIR",
+        "RAMSES 2xARC-VIS, ACC-VIS",
+        "RAMSES ARC-VIS, ACC-VIS",
+        "SE-590",
+        "UNKNOWN",
+        "USB4000"
+      ]
+    },
+    "aCDOM440": {
+      "n_dev": 2147,
+      "n_confirm": 2149,
+      "n_dev_datasets": 23,
+      "n_confirm_datasets": 13,
+      "n_dev_datasets_ge10": 22,
+      "n_confirm_datasets_ge10": 12,
+      "n_dev_instruments": 18,
+      "n_confirm_instruments": 10,
+      "unseen_instruments_in_confirm": [
+        "FieldSpec FR",
+        "FieldSpec Pro Dual VNIR",
+        "RAMSES 2xARC-VIS, ACC-VIS",
+        "SE-590"
+      ]
+    },
+    "Secchi_depth": {
+      "n_dev": 2590,
+      "n_confirm": 981,
+      "n_dev_datasets": 21,
+      "n_confirm_datasets": 10,
+      "n_dev_datasets_ge10": 20,
+      "n_confirm_datasets_ge10": 9,
+      "n_dev_instruments": 15,
+      "n_confirm_instruments": 10,
+      "unseen_instruments_in_confirm": [
+        "FieldSpec FR",
+        "FieldSpec Pro Dual VNIR",
+        "RAMSES 2xARC-VIS, ACC-VIS",
+        "RAMSES ARC-VIS, ACC-VIS",
+        "SE-590"
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "total_independent_checks": 1888,
+  "max_rounding_diff": 5e-05,
+  "sealed_predictions_sha256": "b60ca9c8ef379dfa7c668a4afda69c64b563eca42899cb12617b7e002ebd3837",
+  "pre_unblind_manifest_sha256": "54ffc0ef3a5b639ea37d1398ef1c9c5b5e9c1a4ae67673ccb6c945bc76fa4edf",
+  "confirmation_results_sha256": "91318d72daf748bc9dfcd31bf2cb1e9a20d6ff987f63677ec208d99134267d81"
+}

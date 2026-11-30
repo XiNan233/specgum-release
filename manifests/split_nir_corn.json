@@ -1,0 +1,40 @@
+{
+  "source_zip": "corn.mat.zip",
+  "source_sha256": "8a2d1a03648b6ad334caaafa5d8377bf945ba1477a5082c4963d705d07cca795",
+  "n_total_samples": 80,
+  "n_dev_samples": 48,
+  "n_confirm_samples": 32,
+  "n_wavelengths": 700,
+  "wl_range_nm": [
+    1100.0,
+    2498.0
+  ],
+  "spectrometers": [
+    "m5",
+    "mp5",
+    "mp6"
+  ],
+  "dev_target_stats": {
+    "moisture": {
+      "mean": 10.224041666666666,
+      "std": 0.37003242866523056
+    },
+    "oil": {
+      "mean": 3.4866875000000004,
+      "std": 0.1694678135922866
+    },
+    "protein": {
+      "mean": 8.575083333333334,
+      "std": 0.43157095946733437
+    },
+    "starch": {
+      "mean": 64.85929166666666,
+      "std": 0.772707360473909
+    }
+  },
+  "dev_spec_diff_rmse": {
+    "m5_mp5": 0.044751464371928285,
+    "m5_mp6": 0.05631480593512074,
+    "mp5_mp6": 0.012124275199474394
+  }
+}

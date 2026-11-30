@@ -1,0 +1,36 @@
+{
+  "source_zip": "nir_shootout_2002.mat.zip",
+  "source_sha256": "04c03a4314ab8e8f63e0ecc788b657b5d1b5450791ce465ad41ad90cb5d52125",
+  "n_dev_tablets": 195,
+  "n_confirm_tablets": 460,
+  "n_wavelengths": 650,
+  "wl_range_nm": [
+    600.0,
+    1898.0
+  ],
+  "spectrometers": [
+    "Instrument_1",
+    "Instrument_2"
+  ],
+  "dev_target_stats": {
+    "weight": {
+      "mean": 379.2482046274038,
+      "std": 5.379077543126481,
+      "min": 363.8999938964844,
+      "max": 390.989990234375
+    },
+    "hardness": {
+      "mean": 19.53025642297207,
+      "std": 1.466849863925619,
+      "min": 13.800000190734863,
+      "max": 23.5
+    },
+    "assay": {
+      "mean": 193.27692323342347,
+      "std": 19.577871461076565,
+      "min": 151.60000610351562,
+      "max": 239.10000610351562
+    }
+  },
+  "dev_spec_diff_rmse": 0.1241437088031669
+}

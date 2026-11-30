@@ -1,0 +1,37 @@
+{
+  "source_visnir_sha256": "e5a08c0deda182b7c123505c9f39adf9f5c9f6313c0022e74c51bc1f10b27a83",
+  "source_lab_sha256": "29554a5aab85e942373885d1f300c84caa94e7888ee28f0f44a6d9cc7bce80d9",
+  "n_rows": 14740,
+  "n_wavelengths": 201,
+  "n_dev_groups": 76,
+  "n_confirm_groups": 51,
+  "by_spectrometer": {
+    "ASD FieldSpec Pro FR": 2574,
+    "ASD Labspec 2500": 5852,
+    "Metrohm NIRS XDS RapidContent Analyzer": 6314
+  },
+  "by_dataset_split": {
+    "ICRAF.ISRIC|DEV": 1503,
+    "ICRAF.ISRIC|CONFIRM": 1071,
+    "KSSL.SSL|DEV": 3581,
+    "KSSL.SSL|CONFIRM": 2271,
+    "LUCAS.SSL|DEV": 3517,
+    "LUCAS.SSL|CONFIRM": 2359,
+    "LUCAS.WOODWELL.SSL|DEV": 257,
+    "LUCAS.WOODWELL.SSL|CONFIRM": 181
+  },
+  "targets": {
+    "oc": {
+      "n_dev": 8812,
+      "n_confirm": 5845
+    },
+    "clay": {
+      "n_dev": 3581,
+      "n_confirm": 2538
+    },
+    "ph": {
+      "n_dev": 5281,
+      "n_confirm": 3596
+    }
+  }
+}
